@@ -1,0 +1,15 @@
+streamlit
+fastapi
+uvicorn
+pdfplumber
+sentence-transformers
+faiss-cpu
+numpy
+python-dotenv
+groq
+crewai
+transformers
+torch
+plotly
+pandas
+fastmcp
